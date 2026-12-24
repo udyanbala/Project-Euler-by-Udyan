@@ -35,7 +35,7 @@ def calculate_range_stats(start_year: int, end_year: int) -> tuple[int, int]:
 def main() -> None:
     print(
         "This program calculates the total number of months and how many Sundays "
-        "fall on the first of the month between two given years."
+        "fall on the first of the month between two given years!"
     )
     start_year = read_year("Enter the start year: ")
     end_year = read_year("Enter the end year: ")
